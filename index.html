@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SomaWay: body weather for working students</title>
+<meta name="description" content="SomaWay checks in on your energy, sleep and mood, shows the days that will wear you down, and helps you rest or ask for help before you run low.">
+<meta property="og:title" content="SomaWay">
+<meta property="og:description" content="Body weather for working students.">
+<link rel="icon" href="assets/cloud.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="index.html"><img src="assets/cloud-mark.svg" alt="">SomaWay</a>
+  <nav><a href="#checkin">Check-ins</a><a href="#weather">Body weather</a><a href="#rest">Rest</a><a href="#screens">Screens</a></nav>
+  <a class="btn btn-yellow btn-sm" href="#get">Get the app</a>
+</div></header>
+
+<section class="hero">
+  <div class="wrap hero-text">
+    <h1>Check your body's forecast.</h1>
+    <p class="lead">SomaWay is body weather for working students. It checks in on your energy, sleep and mood, spots the days that will wear you down, and helps you rest or ask for help before they hit.</p>
+    <div class="hero-cta">
+      <a class="btn btn-yellow" href="https://github.com/marzafiee/somaway/releases/latest/download/somaway.apk">Download for Android</a>
+      <a class="btn btn-ghost" href="https://somaway.expo.app">Open on iPhone</a>
+    </div>
+    <small>Free while we test with students.</small>
+  </div>
+  <img class="meadow" src="assets/art/hero-meadow.svg" alt="SomaWay's weather buddies in a field: one naps, one stretches, one hides from its own rain cloud, one waves, one drinks water and one flies a kite">
+</section>
+
+<section class="checkin" id="checkin"><div class="wrap split">
+  <div>
+    <h2>One tap to check in</h2>
+    <p class="lead">Pick the battery that matches your energy and you're done.</p>
+    <ul class="ticks">
+      <li>Add sleep, naps and feelings when you have a minute more</li>
+      <li>Say if you woke up rested</li>
+      <li>Any day counts, even yesterday</li>
+      <li>No streaks to break</li>
+    </ul>
+  </div>
+  <div class="picker" aria-label="A sample check-in">
+    <div class="picker-head"><b>How's your body doing?</b><span class="try"><i></i>Try it</span></div>
+    <p>About 6h of sleep last night.</p>
+    <div class="levels" role="group" aria-label="Energy">
+      <button type="button" class="lvl" aria-pressed="false" data-level="Empty"><img src="assets/art/energy-empty.svg" alt=""><span>Empty</span></button>
+      <button type="button" class="lvl" aria-pressed="false" data-level="Low"><img src="assets/art/energy-low.svg" alt=""><span>Low</span></button>
+      <button type="button" class="lvl on" aria-pressed="true" data-level="Half"><img src="assets/art/energy-half.svg" alt=""><span>Half</span></button>
+      <button type="button" class="lvl" aria-pressed="false" data-level="Good"><img src="assets/art/energy-good.svg" alt=""><span>Good</span></button>
+      <button type="button" class="lvl" aria-pressed="false" data-level="Full"><img src="assets/art/energy-full.svg" alt=""><span>Full</span></button>
+    </div>
+    <p class="picked" aria-live="polite"></p>
+    <span class="pill">Full check-in <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+  </div>
+</div></section>
+
+<section class="week" id="weather"><div class="wrap">
+  <div class="center">
+    <h2>Spot the heavy days early</h2>
+    <p class="lead">SomaWay reads your classes, shifts and deadlines and rates each day Clear, Cloudy or Stormy, with the reasons why.</p>
+  </div>
+  <div class="board">
+    <div class="board-head"><span>Efua's body weather</span><span class="live"><i></i>Forecast</span></div>
+    <div class="days">
+      <div class="day"><b>Mon</b><img src="assets/art/day-mon.svg" alt=""><div class="f">Clear</div><p>Rested, 2 classes</p></div>
+      <div class="day"><b>Tue</b><img src="assets/art/day-tue.svg" alt=""><div class="f">Cloudy</div><p>A late shift cuts into sleep</p></div>
+      <div class="day storm"><b>Wed</b><img src="assets/art/day-wed.svg" alt=""><div class="f">Stormy</div><p>9 busy hours, little time to rest</p></div>
+      <div class="day"><b>Thu</b><img src="assets/art/day-thu.svg" alt=""><div class="f">Clearing</div><p>Evening off to recover</p></div>
+      <div class="day"><b>Fri</b><img src="assets/art/day-fri.svg" alt=""><div class="f">Clear</div><p>Energy back up</p></div>
+      <div class="day"><b>Sat</b><img src="assets/art/day-sat.svg" alt=""><div class="f">Clear</div><p>Lie-in, nothing planned</p></div>
+      <div class="day"><b>Sun</b><img src="assets/art/day-sun.svg" alt=""><div class="f">Clear</div><p>Quiet day to reset</p></div>
+    </div>
+    <div class="warning"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#162540" d="m12.5 2-8 12h6l-2 8 9-13h-6z"/></svg><span><b>Storm warning for Wednesday.</b> Try to be in bed by 10:30 on Tuesday, and there's still time to ask for a later start.</span></div>
+  </div>
+</div></section>
+
+<section class="patterns" id="patterns"><div class="wrap split">
+  <div class="mock-stack">
+    <div class="mcard soft"><small>Last week</small><h3>Your body ran low midweek.</h3><p>Tue, Wed and Thu: about 5h sleep a night, energy Low, Low and Empty.</p></div>
+    <div class="stats"><div><small>Avg sleep</small><b>6h 39m</b></div><div><small>Low days</small><b>3</b></div><div><small>Check-ins</small><b>6</b></div></div>
+    <div class="notice-wrap">
+      <img class="sitter2" src="assets/art/sit-notice.svg" alt="">
+      <div class="mcard"><small>What we noticed</small><p class="big">You felt drained on both shift days.</p><div class="row answers"><button type="button" class="pill">Sounds like me</button><button type="button" class="pill pill-line">Not really</button></div></div>
+    </div>
+  </div>
+  <div>
+    <h2>Your patterns, in plain words</h2>
+    <p class="lead">Sleep, energy and busy hours side by side, so you can see what your week is doing to you.</p>
+    <ul class="ticks">
+      <li>Averages after 3 days of check-ins, your words after 5, patterns after 7</li>
+      <li>You decide if a pattern is right</li>
+      <li>Make a summary for a counsellor from the last 2 or 4 weeks. You choose what goes in</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="rest" id="rest"><div class="wrap center">
+  <h2>Rest before the storm</h2>
+  <p class="lead">Small ways to protect your sleep and energy when a busy stretch is coming.</p>
+  <div class="grid3">
+    <div class="card"><img src="assets/art/rest-lights.svg" alt="A sleepy buddy tucked into bed next to an alarm clock"><h3>Lights out on time</h3><p>Before a big day, SomaWay suggests a bedtime and sends one gentle reminder.</p></div>
+    <div class="card"><img src="assets/art/rest-block.svg" alt="A buddy in headphones relaxes on a beanbag with a cup of tea"><h3>A rest block, even when the answer is no</h3><p>If your supervisor can't move your shift, SomaWay offers to add a rest block to your week.</p></div>
+    <div class="card"><img src="assets/art/rest-checkback.svg" alt="A buddy writes in a journal with weather drawings and ticks"><h3>Sunday check-back</h3><p>Each Sunday, compare the forecast with how the week felt, then plan the next one.</p></div>
+  </div>
+</div></section>
+
+
+
+
+
+<section class="ask"><div class="wrap split">
+  <div>
+    <h2>The hard message, already drafted</h2>
+    <p class="lead">When rest isn't enough, ask your supervisor for a lighter day. Pick a heads-up or a request, and SomaWay writes a short, polite message for you.</p>
+    <ul class="ticks">
+      <li>Add what's due, or offer to make up the hours</li>
+      <li>It never mentions your sleep, energy or feelings</li>
+      <li>Send it through WhatsApp or any app, or save it for later</li>
+      <li>Log the reply. Your week only changes when you say so</li>
+    </ul>
+  </div>
+  <div class="msg-wrap">
+    <img class="sitter" src="assets/art/sit-message.svg" alt="">
+    <div class="msg">
+      <span class="chip">Plan for Wednesday</span>
+      <div class="bubble" data-type>Hi Mr. Owusu, I have an essay due on Wednesday. Could I start my shift at 4 pm instead of 2 pm that day? I can make up the hours on Friday. Thank you, Efua</div>
+      <div class="row"><a class="btn btn-purple btn-sm" href="#get">Send with WhatsApp</a><a class="btn btn-line btn-sm" href="#get">Edit</a></div>
+      <div class="note">A sample message. You always read and send it yourself.</div>
+    </div>
+  </div>
+</div></section>
+
+<section class="busy" id="busy"><div class="wrap">
+  <div class="center">
+    <h2>Every kind of busy takes energy</h2>
+    <p class="lead">Shifts, lectures, lab time, rehearsals. If it fills your week, it uses up your battery, and SomaWay counts it.</p>
+  </div>
+  <div class="tiles">
+    <figure class="tile t-yellow"><img src="assets/art/busy-shifts.svg" alt="A buddy in an apron carries a tray of drinks"><figcaption><b>Shifts after class</b>Paid work that eats into rest</figcaption></figure>
+    <figure class="tile t-blue"><img src="assets/art/busy-research.svg" alt="A buddy in glasses reads papers with a magnifying glass"><figcaption><b>Research papers</b>Long reading drains you slowly</figcaption></figure>
+    <figure class="tile t-mint"><img src="assets/art/busy-chemistry.svg" alt="A buddy in goggles holds a bubbling flask"><figcaption><b>Lab reports</b>Hours on your feet</figcaption></figure>
+    <figure class="tile t-lav"><img src="assets/art/busy-biology.svg" alt="A buddy at a microscope"><figcaption><b>Bio practicals</b>Tired eyes by the end</figcaption></figure>
+    <figure class="tile t-peach"><img src="assets/art/busy-coding.svg" alt="A buddy in headphones codes on a laptop while a bug sneaks past"><figcaption><b>Code due Friday</b>Late nights catch up with you</figcaption></figure>
+    <figure class="tile t-pink"><img src="assets/art/busy-exams.svg" alt="A buddy in a graduation cap sits on a stack of books"><figcaption><b>Exam week</b>Sleep is the first thing to go</figcaption></figure>
+    <figure class="tile t-lav"><img src="assets/art/busy-choir.svg" alt="A buddy sings from sheet music"><figcaption><b>Choir rehearsal</b>Fun still costs energy</figcaption></figure>
+    <figure class="tile t-mint"><img src="assets/art/busy-group.svg" alt="Two buddies plan with sticky notes"><figcaption><b>Group projects</b>Extra meetings add up</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="screens" id="screens"><div class="wrap center">
+  <h2>A peek inside</h2>
+  <div class="phones">
+    <figure><img class="topper" src="assets/art/top-today.svg" alt=""><img class="shot" src="assets/screens/today.svg" alt="The Today tab"><figcaption>Today</figcaption></figure>
+    <figure><img class="topper" src="assets/art/top-body.svg" alt=""><img class="shot" src="assets/screens/body.svg" alt="The Body tab"><figcaption>Body</figcaption></figure>
+    <figure><img class="topper" src="assets/art/top-stormy.svg" alt=""><img class="shot" src="assets/screens/stormy-day.svg" alt="A stormy Wednesday"><figcaption>A stormy Wednesday</figcaption></figure>
+    <figure><img class="topper" src="assets/art/top-ask.svg" alt=""><img class="shot" src="assets/screens/ask.svg" alt="A message to a supervisor"><figcaption>Ask</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="more" id="features"><div class="wrap center">
+  <h2>A few more things</h2>
+  <div class="grid3">
+    <div class="card"><img src="assets/art/feat-track.svg" alt="A buddy with a water bottle next to a sneaker"><h3>Track what matters</h3><p>Sleep and energy always. Mood is on by default, and exercise and water are there if you want them.</p></div>
+    <div class="card"><img src="assets/art/feat-friends.svg" alt="Two buddies high-five"><h3>Friends</h3><p>Share a moment, react and chat with your people.</p></div>
+    <div class="card"><img src="assets/art/feat-theme.svg" alt="A buddy paints a picture that is half day, half night"><h3>Make it yours</h3><p>Themes in light and dark, and a cloud buddy who naps above your tabs.</p></div>
+  </div>
+</div></section>
+
+<section class="privacy"><div class="wrap">
+  <img src="assets/art/privacy.svg" alt="A buddy hugs a padlock under the moon">
+  <div><h2>Your body stays yours</h2><p>Your check-ins, sleep and feelings stay on your phone. SomaWay only asks for your calendar or contacts when you choose to connect them.</p></div>
+</div></section>
+
+<section id="get"><div class="wrap center">
+  <h2>Try SomaWay this week</h2>
+  <div class="cols2">
+    <div class="get android"><img class="get-art" src="assets/art/get-android.svg" alt=""><span class="tag">Android</span><h3>The full app</h3>
+      <ol><li>On your phone, tap Download for Android.</li><li>Open somaway.apk. If Android asks, allow your browser to install apps.</li><li>Open SomaWay and tap Get started.</li></ol>
+      <a class="btn btn-purple" href="https://github.com/marzafiee/somaway/releases/latest/download/somaway.apk">Download for Android</a></div>
+    <div class="get iphone"><img class="get-art" src="assets/art/get-iphone.svg" alt=""><span class="tag">iPhone</span><h3>The web app</h3>
+      <ol><li>Open the link in Safari on your iPhone.</li><li>Tap Share, then Add to Home Screen.</li><li>Open SomaWay from your Home Screen.</li></ol>
+      <a class="btn btn-line" href="https://somaway.expo.app">Open in Safari</a>
+      <div class="limit">The iPhone web app can't ring reminders, sign in with Google or add friends yet.</div></div>
+  </div>
+  <div class="test">
+    <img src="assets/art/test-bugs.svg" alt="A buddy with a magnifying glass finds a bug">
+    <div><h3>Help us find the bugs</h3><p>Sign up and we'll email you the link and what to try.</p></div>
+    <a class="btn" href="https://script.google.com/macros/s/AKfycbzpf02iOe7e8PeVtDNwz6yiV1mgPIZDcekqFI3tXwN6sJxDmxTkD2esrHSIKnHziifa/exec">Sign up to test</a>
+  </div>
+</div></section>
+
+<footer>
+  <img class="parade" src="assets/art/footer-parade.svg" alt="">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="assets/cloud-mark.svg" alt="">SomaWay</a>
+    <span class="made">Made by SomaLab</span>
+    <nav><a href="https://script.google.com/macros/s/AKfycbzpf02iOe7e8PeVtDNwz6yiV1mgPIZDcekqFI3tXwN6sJxDmxTkD2esrHSIKnHziifa/exec">Sign up to test</a><a href="https://github.com/marzafiee/somaway">GitHub</a></nav>
+    <span>&copy; 2026 SomaLab</span>
+  </div>
+</footer>
+<aside class="pop" id="pop" aria-label="Testing invite" hidden>
+  <div class="pop-head"><img src="assets/somalab-avatar.svg" alt=""><b>SomaLab</b><span>now</span><button type="button" class="pop-x" aria-label="Close">&times;</button></div>
+  <p class="pop-title">Want to test SomaWay?</p>
+  <p>We're looking for working students to try it and tell us what to fix.</p>
+  <div class="pop-row"><a class="btn btn-purple btn-sm" href="https://script.google.com/macros/s/AKfycbzpf02iOe7e8PeVtDNwz6yiV1mgPIZDcekqFI3tXwN6sJxDmxTkD2esrHSIKnHziifa/exec" target="_blank" rel="noopener">I'm in</a><button type="button" class="btn btn-line btn-sm pop-later">Maybe later</button></div>
+</aside>
+<script src="main.js" defer></script>
+</body>
+</html>
